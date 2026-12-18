@@ -1,0 +1,11 @@
+# datos personales y de reuniones: nunca se suben
+reuniones/
+documentos/
+susurro.json
+susurro.log
+
+# pesados o generados
+modelos/
+__pycache__/
+*.pyc
+cuelgues.txt

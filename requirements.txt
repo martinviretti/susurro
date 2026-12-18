@@ -1,0 +1,11 @@
+PySide6-Essentials>=6.8
+numpy>=2.0
+soundcard>=0.4
+pycaw>=20240316
+comtypes>=1.4
+openvino-genai>=2025.0
+pypdf>=4.0
+python-docx>=1.1
+python-pptx>=1.0
+openpyxl>=3.1
+psutil>=6.0
